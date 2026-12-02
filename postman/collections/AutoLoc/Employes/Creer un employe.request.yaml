@@ -4,13 +4,13 @@ method: POST
 headers:
   Content-Type: application/json
 body:
-  type: text
+  type: json
   content: |-
     {
       "nom": "Ben Ali",
       "prenom": "Mohamed",
       "role": "AGENT",
-      "agence": { "idAgence": 1 }
+      "agenceId": 7
     }
 scripts:
   - type: afterResponse

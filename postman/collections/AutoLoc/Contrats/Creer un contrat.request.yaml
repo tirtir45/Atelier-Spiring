@@ -4,11 +4,11 @@ method: POST
 headers:
   Content-Type: application/json
 body:
-  type: text
+  type: json
   content: |-
     {
       "dateSignature": "2026-11-02",
-      "montantTotal": 480.00,
+      "montantTotal": -1500.00,
       "valide": true
     }
 scripts:

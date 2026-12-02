@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{baseUrl}}/api/vehicules/{{vehiculeId}}/affecter-agence/{{agenceId}}"
+method: PUT
+order: 9000
